@@ -22,4 +22,4 @@ require (
 	modernc.org/memory v1.13.2 // indirect
 )
 
-replace github.com/imdario/mergo => dario.cat/mergo v1.0.2
+replace github.com/imdario/mergo => dario.cat/mergo v1.1.0
