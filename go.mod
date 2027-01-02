@@ -7,7 +7,7 @@ require (
 	modernc.org/sqlite v1.64.0
 )
 
-require github.com/rs/zerolog v1.35.1
+require github.com/rs/zerolog v1.36.0
 
 require (
 	github.com/dustin/go-humanize v1.1.0 // indirect
